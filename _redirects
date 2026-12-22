@@ -1,262 +1,493 @@
+# Every link has two lines, with and without a trailing slash, because
+# Cloudflare Pages matches addresses exactly. Without the 301 it would send
+# temporary (302) redirects.
+
 # PODCASTS NUMBERS
 
-/series/001 https://soundcloud.com/artaphine/artaphine-series-001-tommy-holohan
-/series/002 https://soundcloud.com/artaphine/artaphine-series-002-anthro-live
-/series/003 https://soundcloud.com/artaphine/artaphine-series-003-myler-ossian-live-at-intercell
-/series/004 https://soundcloud.com/artaphine/artaphine-series-004-sp-x
-/series/005 https://soundcloud.com/artaphine/artaphine-series-005-ireen-amnes
-/series/006 https://soundcloud.com/artaphine/artaphine-series-006-brutuzz
-/series/007 https://soundcloud.com/artaphine/artaphine-series-007-silent-one
-/series/008 https://soundcloud.com/artaphine/artaphine-series-008-echoes-of-october
-/series/009 https://soundcloud.com/artaphine/artaphine-series-009-aoud
-/series/010 https://soundcloud.com/artaphine/artaphine-series-010-and
-/series/011 https://soundcloud.com/artaphine/artaphine-series-011-comrade-winston
-/series/012 https://soundcloud.com/artaphine/artaphine-series-012-endlec
-/series/013 https://soundcloud.com/artaphine/artaphine-series-013-annanan-live
-/series/014 https://soundcloud.com/artaphine/artaphine-series-014-dimi-angelis
-/series/015 https://soundcloud.com/artaphine/artaphine-series-015-the-sixteen-steps
-/series/016 https://soundcloud.com/artaphine/artaphine-series-016-keikari
-/series/017 https://soundcloud.com/artaphine/artaphine-series-017-rendered
-/series/018 https://soundcloud.com/artaphine/artaphine-series-018-mod3rn
-/series/019 https://soundcloud.com/artaphine/artaphine-series-019-demian-licht
-/series/020 https://soundcloud.com/artaphine/artaphine-series-020-edge-of-motion
-/series/021 https://soundcloud.com/artaphine/artaphine-series-021-lakehaze
-/series/022 https://soundcloud.com/artaphine/artaphine-series-022-glos
-/series/023 https://soundcloud.com/artaphine/artaphine-series-023-daniloincorvaia
-/series/024 https://soundcloud.com/artaphine/artaphine-series-024-celldod
-/series/025 https://soundcloud.com/artaphine/eomac-presents-bedouin-trax-artaphine-series-025
-/series/026 https://soundcloud.com/artaphine/distant-echoes-artaphine-series-026
-/series/027 https://soundcloud.com/artaphine/artaphine-series-027-symmetrical-behaviour
-/series/028 https://soundcloud.com/artaphine/arvu-live-artaphine-series-028
-/series/029 https://soundcloud.com/artaphine/rhys-fulber-artaphine-series-029
-/series/030 https://soundcloud.com/artaphine/abstract-division-artaphine-series-030
-/series/031 https://soundcloud.com/artaphine/lewski-artaphine-series-031
-/series/032 https://soundcloud.com/artaphine/domenico-crisci-artaphine-series-032
-/series/033 https://soundcloud.com/artaphine/melier-avenue-artaphine-series-033
-/series/034 https://soundcloud.com/artaphine/naty-seres-artaphine-series-034
-/series/035 https://soundcloud.com/artaphine/amotik-artaphine-series-035
-/series/036 https://soundcloud.com/artaphine/rune-bagge-artaphine-series-036
-/series/037 https://soundcloud.com/artaphine/moving-thoughts-live-artaphine-series-037
-/series/038 https://soundcloud.com/artaphine/dj-varsovie-artaphine-series-038
-/series/039 https://soundcloud.com/artaphine/temudo-artaphine-series-039
-/series/040 https://soundcloud.com/artaphine/albert-van-abbe-artaphine-series-040
-/series/041 https://soundcloud.com/artaphine/gianni-vercetti-artaphine-series-041
-/series/042 https://soundcloud.com/artaphine/mrd-live-artaphine-series-042
-/series/043 https://soundcloud.com/artaphine/unhuman-artaphine-series-043
-/series/044 https://soundcloud.com/artaphine/assembler-code-artaphine-series-044
-/series/045 https://soundcloud.com/artaphine/nene-h-artaphine-series-045
-/series/046 https://soundcloud.com/artaphine/swarm-intelligence-artaphine-series-046
-/series/047 https://soundcloud.com/artaphine/sedvs-artaphine-series-047
-/series/048 https://soundcloud.com/artaphine/trudge-live-artaphine-series-048
-/series/049 https://soundcloud.com/artaphine/ryan-james-ford-artaphine-series-049
-/series/050 https://soundcloud.com/artaphine/shdw-obscure-shape-artaphine-series-050
-/series/051 https://soundcloud.com/artaphine/border-one-artaphine-series-051
-/series/052 https://soundcloud.com/artaphine/salome-artaphine-series-052
-/series/053 https://soundcloud.com/artaphine/hitam-artaphine-series-053
-/series/054 https://soundcloud.com/artaphine/tim-tama-artaphine-series-054
-/series/055 https://soundcloud.com/artaphine/lokier-artaphine-series-055
-/series/056 https://soundcloud.com/artaphine/rove-ranger-artaphine-series-056
-/series/057 https://soundcloud.com/artaphine/rommek-artaphine-series-057
-/series/058 https://soundcloud.com/artaphine/volpe-artaphine-series-058
-/series/059 https://soundcloud.com/artaphine/assumption-artaphine-series-059
-/series/060 https://soundcloud.com/artaphine/norbak-artaphine-series-060
-/series/061 https://soundcloud.com/artaphine/julian-muller-artaphine-series-061
-/series/062 https://soundcloud.com/artaphine/yanamaste-artaphine-series-062
-/series/063 https://soundcloud.com/artaphine/coco-bryce-artaphine-series-063
-/series/064 https://soundcloud.com/artaphine/volster-artaphine-series-064
-/series/065 https://soundcloud.com/artaphine/raar-artaphine-series-065
-/series/066 https://soundcloud.com/artaphine/747-artaphine-series-066
-/series/067 https://soundcloud.com/artaphine/the-lady-machine-artaphine-series-067
-/series/068 https://soundcloud.com/artaphine/sina-xx-artaphine-series-068
-/series/069 https://soundcloud.com/artaphine/arkan-artaphine-series-069
-/series/070 https://soundcloud.com/artaphine/keith-carnal-artaphine-series-070
-/series/071 https://soundcloud.com/artaphine/cressida-artaphine-series-071/
-/series/072 https://soundcloud.com/artaphine/linn-elisabet-artaphine-series-072
-/series/073 https://soundcloud.com/artaphine/marco-bruno-artaphine-series-073
-/series/074 https://soundcloud.com/artaphine/somniac-one-artaphine-series-074
-/series/075 https://soundcloud.com/artaphine/michal-jablonski-artaphine-series-075
-/series/076 https://soundcloud.com/artaphine/ignota-artaphine-series-076
-/series/077 https://soundcloud.com/artaphine/tom-place-artaphine-series-077
-/series/078 https://soundcloud.com/artaphine/mathis-ruffing-artaphine-series-078
-/series/079 https://soundcloud.com/artaphine/cravo-artaphine-series-079
-/series/080 https://soundcloud.com/artaphine/dj-plant-texture-artaphine-series-080
-/series/081 https://soundcloud.com/artaphine/clotur-artaphine-series-081
-/series/082 https://soundcloud.com/artaphine/henning-baer-artaphine-series-082
-/series/083 https://soundcloud.com/artaphine/measure-divide-artaphine-series-083
-/series/084 https://soundcloud.com/artaphine/kameliia-artaphine-series-084
-/series/085 https://soundcloud.com/artaphine/nick-moody-artaphine-series-085
-/series/086 https://soundcloud.com/artaphine/quelza-artaphine-series-086
-/series/087 https://soundcloud.com/artaphine/conceptual-artaphine-series-087
-/series/088 https://soundcloud.com/artaphine/sorcery-artaphine-series-088
-/series/089 https://soundcloud.com/artaphine/insolate-artaphine-series-089
-/series/090 https://soundcloud.com/artaphine/rebecca-delle-piane-artaphine-series-090
-/series/091 https://soundcloud.com/artaphine/hollden-artaphine-series-091
-/series/092 https://soundcloud.com/artaphine/tauceti-artaphine-series-092
-/series/093 https://soundcloud.com/artaphine/grafin-artaphine-series-093
-/series/094 https://soundcloud.com/artaphine/perfo-artaphine-series-094
-/series/095 https://soundcloud.com/artaphine/yogg-artaphine-series-095
-/series/096 https://soundcloud.com/artaphine/jltz-artaphine-series-096
-/series/097 https://soundcloud.com/artaphine/hysteria-temple-foundation-artaphine-series-097/
-/series/098 https://soundcloud.com/artaphine/thoms-traxx-artaphine-series-098
-/series/099 https://soundcloud.com/artaphine/paula-koski-artaphine-series-099/
-/series/100 https://soundcloud.com/artaphine/head-front-panel-artaphine-series-100
-/series/101 https://soundcloud.com/artaphine/comrade-winston-artaphine-series-101
-/series/102 https://soundcloud.com/artaphine/blanka-artaphine-series-102
-/series/103 https://soundcloud.com/artaphine/any-mello-artaphine-series-103
-/series/103 https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104
-/series/104 https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104
-/series/105 https://soundcloud.com/artaphine/fergus-sweetland-artaphine-series-105
-/series/106 https://soundcloud.com/artaphine/essy-artaphine-series-106
-/series/107 https://soundcloud.com/artaphine/jephta-artaphine-series-107
-/series/108 https://soundcloud.com/artaphine/delta-division-artaphine-series-108
-/series/109 https://soundcloud.com/artaphine/ancient-methods-artaphine-series-109
-/series/110 https://soundcloud.com/artaphine/finalversion3-artaphine-series-110
-/series/111 https://soundcloud.com/artaphine/crystal-geometry-artaphine-series-111
-/series/112 https://soundcloud.com/artaphine/sama-artaphine-series-112
+/series/001 https://soundcloud.com/artaphine/artaphine-series-001-tommy-holohan 301
+/series/001/ https://soundcloud.com/artaphine/artaphine-series-001-tommy-holohan 301
+/series/002 https://soundcloud.com/artaphine/artaphine-series-002-anthro-live 301
+/series/002/ https://soundcloud.com/artaphine/artaphine-series-002-anthro-live 301
+/series/003 https://soundcloud.com/artaphine/artaphine-series-003-myler-ossian-live-at-intercell 301
+/series/003/ https://soundcloud.com/artaphine/artaphine-series-003-myler-ossian-live-at-intercell 301
+/series/004 https://soundcloud.com/artaphine/artaphine-series-004-sp-x 301
+/series/004/ https://soundcloud.com/artaphine/artaphine-series-004-sp-x 301
+/series/005 https://soundcloud.com/artaphine/artaphine-series-005-ireen-amnes 301
+/series/005/ https://soundcloud.com/artaphine/artaphine-series-005-ireen-amnes 301
+/series/006 https://soundcloud.com/artaphine/artaphine-series-006-brutuzz 301
+/series/006/ https://soundcloud.com/artaphine/artaphine-series-006-brutuzz 301
+/series/007 https://soundcloud.com/artaphine/artaphine-series-007-silent-one 301
+/series/007/ https://soundcloud.com/artaphine/artaphine-series-007-silent-one 301
+/series/008 https://soundcloud.com/artaphine/artaphine-series-008-echoes-of-october 301
+/series/008/ https://soundcloud.com/artaphine/artaphine-series-008-echoes-of-october 301
+/series/009 https://soundcloud.com/artaphine/artaphine-series-009-aoud 301
+/series/009/ https://soundcloud.com/artaphine/artaphine-series-009-aoud 301
+/series/010 https://soundcloud.com/artaphine/artaphine-series-010-and 301
+/series/010/ https://soundcloud.com/artaphine/artaphine-series-010-and 301
+/series/011 https://soundcloud.com/artaphine/artaphine-series-011-comrade-winston 301
+/series/011/ https://soundcloud.com/artaphine/artaphine-series-011-comrade-winston 301
+/series/012 https://soundcloud.com/artaphine/artaphine-series-012-endlec 301
+/series/012/ https://soundcloud.com/artaphine/artaphine-series-012-endlec 301
+/series/013 https://soundcloud.com/artaphine/artaphine-series-013-annanan-live 301
+/series/013/ https://soundcloud.com/artaphine/artaphine-series-013-annanan-live 301
+/series/014 https://soundcloud.com/artaphine/artaphine-series-014-dimi-angelis 301
+/series/014/ https://soundcloud.com/artaphine/artaphine-series-014-dimi-angelis 301
+/series/015 https://soundcloud.com/artaphine/artaphine-series-015-the-sixteen-steps 301
+/series/015/ https://soundcloud.com/artaphine/artaphine-series-015-the-sixteen-steps 301
+/series/016 https://soundcloud.com/artaphine/artaphine-series-016-keikari 301
+/series/016/ https://soundcloud.com/artaphine/artaphine-series-016-keikari 301
+/series/017 https://soundcloud.com/artaphine/artaphine-series-017-rendered 301
+/series/017/ https://soundcloud.com/artaphine/artaphine-series-017-rendered 301
+/series/018 https://soundcloud.com/artaphine/artaphine-series-018-mod3rn 301
+/series/018/ https://soundcloud.com/artaphine/artaphine-series-018-mod3rn 301
+/series/019 https://soundcloud.com/artaphine/artaphine-series-019-demian-licht 301
+/series/019/ https://soundcloud.com/artaphine/artaphine-series-019-demian-licht 301
+/series/020 https://soundcloud.com/artaphine/artaphine-series-020-edge-of-motion 301
+/series/020/ https://soundcloud.com/artaphine/artaphine-series-020-edge-of-motion 301
+/series/021 https://soundcloud.com/artaphine/artaphine-series-021-lakehaze 301
+/series/021/ https://soundcloud.com/artaphine/artaphine-series-021-lakehaze 301
+/series/022 https://soundcloud.com/artaphine/artaphine-series-022-glos 301
+/series/022/ https://soundcloud.com/artaphine/artaphine-series-022-glos 301
+/series/023 https://soundcloud.com/artaphine/artaphine-series-023-daniloincorvaia 301
+/series/023/ https://soundcloud.com/artaphine/artaphine-series-023-daniloincorvaia 301
+/series/024 https://soundcloud.com/artaphine/artaphine-series-024-celldod 301
+/series/024/ https://soundcloud.com/artaphine/artaphine-series-024-celldod 301
+/series/025 https://soundcloud.com/artaphine/eomac-presents-bedouin-trax-artaphine-series-025 301
+/series/025/ https://soundcloud.com/artaphine/eomac-presents-bedouin-trax-artaphine-series-025 301
+/series/026 https://soundcloud.com/artaphine/distant-echoes-artaphine-series-026 301
+/series/026/ https://soundcloud.com/artaphine/distant-echoes-artaphine-series-026 301
+/series/027 https://soundcloud.com/artaphine/artaphine-series-027-symmetrical-behaviour 301
+/series/027/ https://soundcloud.com/artaphine/artaphine-series-027-symmetrical-behaviour 301
+/series/028 https://soundcloud.com/artaphine/arvu-live-artaphine-series-028 301
+/series/028/ https://soundcloud.com/artaphine/arvu-live-artaphine-series-028 301
+/series/029 https://soundcloud.com/artaphine/rhys-fulber-artaphine-series-029 301
+/series/029/ https://soundcloud.com/artaphine/rhys-fulber-artaphine-series-029 301
+/series/030 https://soundcloud.com/artaphine/abstract-division-artaphine-series-030 301
+/series/030/ https://soundcloud.com/artaphine/abstract-division-artaphine-series-030 301
+/series/031 https://soundcloud.com/artaphine/lewski-artaphine-series-031 301
+/series/031/ https://soundcloud.com/artaphine/lewski-artaphine-series-031 301
+/series/032 https://soundcloud.com/artaphine/domenico-crisci-artaphine-series-032 301
+/series/032/ https://soundcloud.com/artaphine/domenico-crisci-artaphine-series-032 301
+/series/033 https://soundcloud.com/artaphine/melier-avenue-artaphine-series-033 301
+/series/033/ https://soundcloud.com/artaphine/melier-avenue-artaphine-series-033 301
+/series/034 https://soundcloud.com/artaphine/naty-seres-artaphine-series-034 301
+/series/034/ https://soundcloud.com/artaphine/naty-seres-artaphine-series-034 301
+/series/035 https://soundcloud.com/artaphine/amotik-artaphine-series-035 301
+/series/035/ https://soundcloud.com/artaphine/amotik-artaphine-series-035 301
+/series/036 https://soundcloud.com/artaphine/rune-bagge-artaphine-series-036 301
+/series/036/ https://soundcloud.com/artaphine/rune-bagge-artaphine-series-036 301
+/series/037 https://soundcloud.com/artaphine/moving-thoughts-live-artaphine-series-037 301
+/series/037/ https://soundcloud.com/artaphine/moving-thoughts-live-artaphine-series-037 301
+/series/038 https://soundcloud.com/artaphine/dj-varsovie-artaphine-series-038 301
+/series/038/ https://soundcloud.com/artaphine/dj-varsovie-artaphine-series-038 301
+/series/039 https://soundcloud.com/artaphine/temudo-artaphine-series-039 301
+/series/039/ https://soundcloud.com/artaphine/temudo-artaphine-series-039 301
+/series/040 https://soundcloud.com/artaphine/albert-van-abbe-artaphine-series-040 301
+/series/040/ https://soundcloud.com/artaphine/albert-van-abbe-artaphine-series-040 301
+/series/041 https://soundcloud.com/artaphine/gianni-vercetti-artaphine-series-041 301
+/series/041/ https://soundcloud.com/artaphine/gianni-vercetti-artaphine-series-041 301
+/series/042 https://soundcloud.com/artaphine/mrd-live-artaphine-series-042 301
+/series/042/ https://soundcloud.com/artaphine/mrd-live-artaphine-series-042 301
+/series/043 https://soundcloud.com/artaphine/unhuman-artaphine-series-043 301
+/series/043/ https://soundcloud.com/artaphine/unhuman-artaphine-series-043 301
+/series/044 https://soundcloud.com/artaphine/assembler-code-artaphine-series-044 301
+/series/044/ https://soundcloud.com/artaphine/assembler-code-artaphine-series-044 301
+/series/045 https://soundcloud.com/artaphine/nene-h-artaphine-series-045 301
+/series/045/ https://soundcloud.com/artaphine/nene-h-artaphine-series-045 301
+/series/046 https://soundcloud.com/artaphine/swarm-intelligence-artaphine-series-046 301
+/series/046/ https://soundcloud.com/artaphine/swarm-intelligence-artaphine-series-046 301
+/series/047 https://soundcloud.com/artaphine/sedvs-artaphine-series-047 301
+/series/047/ https://soundcloud.com/artaphine/sedvs-artaphine-series-047 301
+/series/048 https://soundcloud.com/artaphine/trudge-live-artaphine-series-048 301
+/series/048/ https://soundcloud.com/artaphine/trudge-live-artaphine-series-048 301
+/series/049 https://soundcloud.com/artaphine/ryan-james-ford-artaphine-series-049 301
+/series/049/ https://soundcloud.com/artaphine/ryan-james-ford-artaphine-series-049 301
+/series/050 https://soundcloud.com/artaphine/shdw-obscure-shape-artaphine-series-050 301
+/series/050/ https://soundcloud.com/artaphine/shdw-obscure-shape-artaphine-series-050 301
+/series/051 https://soundcloud.com/artaphine/border-one-artaphine-series-051 301
+/series/051/ https://soundcloud.com/artaphine/border-one-artaphine-series-051 301
+/series/052 https://soundcloud.com/artaphine/salome-artaphine-series-052 301
+/series/052/ https://soundcloud.com/artaphine/salome-artaphine-series-052 301
+/series/053 https://soundcloud.com/artaphine/hitam-artaphine-series-053 301
+/series/053/ https://soundcloud.com/artaphine/hitam-artaphine-series-053 301
+/series/054 https://soundcloud.com/artaphine/tim-tama-artaphine-series-054 301
+/series/054/ https://soundcloud.com/artaphine/tim-tama-artaphine-series-054 301
+/series/055 https://soundcloud.com/artaphine/lokier-artaphine-series-055 301
+/series/055/ https://soundcloud.com/artaphine/lokier-artaphine-series-055 301
+/series/056 https://soundcloud.com/artaphine/rove-ranger-artaphine-series-056 301
+/series/056/ https://soundcloud.com/artaphine/rove-ranger-artaphine-series-056 301
+/series/057 https://soundcloud.com/artaphine/rommek-artaphine-series-057 301
+/series/057/ https://soundcloud.com/artaphine/rommek-artaphine-series-057 301
+/series/058 https://soundcloud.com/artaphine/volpe-artaphine-series-058 301
+/series/058/ https://soundcloud.com/artaphine/volpe-artaphine-series-058 301
+/series/059 https://soundcloud.com/artaphine/assumption-artaphine-series-059 301
+/series/059/ https://soundcloud.com/artaphine/assumption-artaphine-series-059 301
+/series/060 https://soundcloud.com/artaphine/norbak-artaphine-series-060 301
+/series/060/ https://soundcloud.com/artaphine/norbak-artaphine-series-060 301
+/series/061 https://soundcloud.com/artaphine/julian-muller-artaphine-series-061 301
+/series/061/ https://soundcloud.com/artaphine/julian-muller-artaphine-series-061 301
+/series/062 https://soundcloud.com/artaphine/yanamaste-artaphine-series-062 301
+/series/062/ https://soundcloud.com/artaphine/yanamaste-artaphine-series-062 301
+/series/063 https://soundcloud.com/artaphine/coco-bryce-artaphine-series-063 301
+/series/063/ https://soundcloud.com/artaphine/coco-bryce-artaphine-series-063 301
+/series/064 https://soundcloud.com/artaphine/volster-artaphine-series-064 301
+/series/064/ https://soundcloud.com/artaphine/volster-artaphine-series-064 301
+/series/065 https://soundcloud.com/artaphine/raar-artaphine-series-065 301
+/series/065/ https://soundcloud.com/artaphine/raar-artaphine-series-065 301
+/series/066 https://soundcloud.com/artaphine/747-artaphine-series-066 301
+/series/066/ https://soundcloud.com/artaphine/747-artaphine-series-066 301
+/series/067 https://soundcloud.com/artaphine/the-lady-machine-artaphine-series-067 301
+/series/067/ https://soundcloud.com/artaphine/the-lady-machine-artaphine-series-067 301
+/series/068 https://soundcloud.com/artaphine/sina-xx-artaphine-series-068 301
+/series/068/ https://soundcloud.com/artaphine/sina-xx-artaphine-series-068 301
+/series/069 https://soundcloud.com/artaphine/arkan-artaphine-series-069 301
+/series/069/ https://soundcloud.com/artaphine/arkan-artaphine-series-069 301
+/series/070 https://soundcloud.com/artaphine/keith-carnal-artaphine-series-070 301
+/series/070/ https://soundcloud.com/artaphine/keith-carnal-artaphine-series-070 301
+/series/071 https://soundcloud.com/artaphine/cressida-artaphine-series-071/ 301
+/series/071/ https://soundcloud.com/artaphine/cressida-artaphine-series-071/ 301
+/series/072 https://soundcloud.com/artaphine/linn-elisabet-artaphine-series-072 301
+/series/072/ https://soundcloud.com/artaphine/linn-elisabet-artaphine-series-072 301
+/series/073 https://soundcloud.com/artaphine/marco-bruno-artaphine-series-073 301
+/series/073/ https://soundcloud.com/artaphine/marco-bruno-artaphine-series-073 301
+/series/074 https://soundcloud.com/artaphine/somniac-one-artaphine-series-074 301
+/series/074/ https://soundcloud.com/artaphine/somniac-one-artaphine-series-074 301
+/series/075 https://soundcloud.com/artaphine/michal-jablonski-artaphine-series-075 301
+/series/075/ https://soundcloud.com/artaphine/michal-jablonski-artaphine-series-075 301
+/series/076 https://soundcloud.com/artaphine/ignota-artaphine-series-076 301
+/series/076/ https://soundcloud.com/artaphine/ignota-artaphine-series-076 301
+/series/077 https://soundcloud.com/artaphine/tom-place-artaphine-series-077 301
+/series/077/ https://soundcloud.com/artaphine/tom-place-artaphine-series-077 301
+/series/078 https://soundcloud.com/artaphine/mathis-ruffing-artaphine-series-078 301
+/series/078/ https://soundcloud.com/artaphine/mathis-ruffing-artaphine-series-078 301
+/series/079 https://soundcloud.com/artaphine/cravo-artaphine-series-079 301
+/series/079/ https://soundcloud.com/artaphine/cravo-artaphine-series-079 301
+/series/080 https://soundcloud.com/artaphine/dj-plant-texture-artaphine-series-080 301
+/series/080/ https://soundcloud.com/artaphine/dj-plant-texture-artaphine-series-080 301
+/series/081 https://soundcloud.com/artaphine/clotur-artaphine-series-081 301
+/series/081/ https://soundcloud.com/artaphine/clotur-artaphine-series-081 301
+/series/082 https://soundcloud.com/artaphine/henning-baer-artaphine-series-082 301
+/series/082/ https://soundcloud.com/artaphine/henning-baer-artaphine-series-082 301
+/series/083 https://soundcloud.com/artaphine/measure-divide-artaphine-series-083 301
+/series/083/ https://soundcloud.com/artaphine/measure-divide-artaphine-series-083 301
+/series/084 https://soundcloud.com/artaphine/kameliia-artaphine-series-084 301
+/series/084/ https://soundcloud.com/artaphine/kameliia-artaphine-series-084 301
+/series/085 https://soundcloud.com/artaphine/nick-moody-artaphine-series-085 301
+/series/085/ https://soundcloud.com/artaphine/nick-moody-artaphine-series-085 301
+/series/086 https://soundcloud.com/artaphine/quelza-artaphine-series-086 301
+/series/086/ https://soundcloud.com/artaphine/quelza-artaphine-series-086 301
+/series/087 https://soundcloud.com/artaphine/conceptual-artaphine-series-087 301
+/series/087/ https://soundcloud.com/artaphine/conceptual-artaphine-series-087 301
+/series/088 https://soundcloud.com/artaphine/sorcery-artaphine-series-088 301
+/series/088/ https://soundcloud.com/artaphine/sorcery-artaphine-series-088 301
+/series/089 https://soundcloud.com/artaphine/insolate-artaphine-series-089 301
+/series/089/ https://soundcloud.com/artaphine/insolate-artaphine-series-089 301
+/series/090 https://soundcloud.com/artaphine/rebecca-delle-piane-artaphine-series-090 301
+/series/090/ https://soundcloud.com/artaphine/rebecca-delle-piane-artaphine-series-090 301
+/series/091 https://soundcloud.com/artaphine/hollden-artaphine-series-091 301
+/series/091/ https://soundcloud.com/artaphine/hollden-artaphine-series-091 301
+/series/092 https://soundcloud.com/artaphine/tauceti-artaphine-series-092 301
+/series/092/ https://soundcloud.com/artaphine/tauceti-artaphine-series-092 301
+/series/093 https://soundcloud.com/artaphine/grafin-artaphine-series-093 301
+/series/093/ https://soundcloud.com/artaphine/grafin-artaphine-series-093 301
+/series/094 https://soundcloud.com/artaphine/perfo-artaphine-series-094 301
+/series/094/ https://soundcloud.com/artaphine/perfo-artaphine-series-094 301
+/series/095 https://soundcloud.com/artaphine/yogg-artaphine-series-095 301
+/series/095/ https://soundcloud.com/artaphine/yogg-artaphine-series-095 301
+/series/096 https://soundcloud.com/artaphine/jltz-artaphine-series-096 301
+/series/096/ https://soundcloud.com/artaphine/jltz-artaphine-series-096 301
+/series/097 https://soundcloud.com/artaphine/hysteria-temple-foundation-artaphine-series-097/ 301
+/series/097/ https://soundcloud.com/artaphine/hysteria-temple-foundation-artaphine-series-097/ 301
+/series/098 https://soundcloud.com/artaphine/thoms-traxx-artaphine-series-098 301
+/series/098/ https://soundcloud.com/artaphine/thoms-traxx-artaphine-series-098 301
+/series/099 https://soundcloud.com/artaphine/paula-koski-artaphine-series-099/ 301
+/series/099/ https://soundcloud.com/artaphine/paula-koski-artaphine-series-099/ 301
+/series/100 https://soundcloud.com/artaphine/head-front-panel-artaphine-series-100 301
+/series/100/ https://soundcloud.com/artaphine/head-front-panel-artaphine-series-100 301
+/series/101 https://soundcloud.com/artaphine/comrade-winston-artaphine-series-101 301
+/series/101/ https://soundcloud.com/artaphine/comrade-winston-artaphine-series-101 301
+/series/102 https://soundcloud.com/artaphine/blanka-artaphine-series-102 301
+/series/102/ https://soundcloud.com/artaphine/blanka-artaphine-series-102 301
+/series/103 https://soundcloud.com/artaphine/any-mello-artaphine-series-103 301
+/series/103/ https://soundcloud.com/artaphine/any-mello-artaphine-series-103 301
+/series/104 https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104 301
+/series/104/ https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104 301
+/series/105 https://soundcloud.com/artaphine/fergus-sweetland-artaphine-series-105 301
+/series/105/ https://soundcloud.com/artaphine/fergus-sweetland-artaphine-series-105 301
+/series/106 https://soundcloud.com/artaphine/essy-artaphine-series-106 301
+/series/106/ https://soundcloud.com/artaphine/essy-artaphine-series-106 301
+/series/107 https://soundcloud.com/artaphine/jephta-artaphine-series-107 301
+/series/107/ https://soundcloud.com/artaphine/jephta-artaphine-series-107 301
+/series/108 https://soundcloud.com/artaphine/delta-division-artaphine-series-108 301
+/series/108/ https://soundcloud.com/artaphine/delta-division-artaphine-series-108 301
+/series/109 https://soundcloud.com/artaphine/ancient-methods-artaphine-series-109 301
+/series/109/ https://soundcloud.com/artaphine/ancient-methods-artaphine-series-109 301
+/series/110 https://soundcloud.com/artaphine/finalversion3-artaphine-series-110 301
+/series/110/ https://soundcloud.com/artaphine/finalversion3-artaphine-series-110 301
+/series/111 https://soundcloud.com/artaphine/crystal-geometry-artaphine-series-111 301
+/series/111/ https://soundcloud.com/artaphine/crystal-geometry-artaphine-series-111 301
+/series/112 https://soundcloud.com/artaphine/sama-artaphine-series-112 301
+/series/112/ https://soundcloud.com/artaphine/sama-artaphine-series-112 301
 
 # END PODCASTS NUMBERS
 
 # BEGIN PODCASTS NAME
 
-/series/tommy-holohan https://soundcloud.com/artaphine/artaphine-series-001-tommy-holohan
-/series/anthro https://soundcloud.com/artaphine/artaphine-series-002-anthro-live
-/series/myler-ossian https://soundcloud.com/artaphine/artaphine-series-003-myler-ossian-live-at-intercell
-/series/sp-x https://soundcloud.com/artaphine/artaphine-series-004-sp-x
-/series/ireen-amnes https://soundcloud.com/artaphine/artaphine-series-005-ireen-amnes
-/series/brutuzz https://soundcloud.com/artaphine/artaphine-series-006-brutuzz
-/series/silent-one https://soundcloud.com/artaphine/artaphine-series-007-silent-one
-/series/echoes-of-october https://soundcloud.com/artaphine/artaphine-series-008-echoes-of-october
-/series/aoud https://soundcloud.com/artaphine/artaphine-series-009-aoud
-/series/and https://soundcloud.com/artaphine/artaphine-series-010-and
-/series/comrade-winston https://soundcloud.com/artaphine/artaphine-series-011-comrade-winston
-/series/endlec https://soundcloud.com/artaphine/artaphine-series-012-endlec
-/series/annanan https://soundcloud.com/artaphine/artaphine-series-013-annanan-live
-/series/dimi-angelis https://soundcloud.com/artaphine/artaphine-series-014-dimi-angelis
-/series/the-sixteen-steps https://soundcloud.com/artaphine/artaphine-series-015-the-sixteen-steps
-/series/keikari https://soundcloud.com/artaphine/artaphine-series-016-keikari
-/series/rendered https://soundcloud.com/artaphine/artaphine-series-017-rendered
-/series/mod3rn https://soundcloud.com/artaphine/artaphine-series-018-mod3rn
-/series/demian-licht https://soundcloud.com/artaphine/artaphine-series-019-demian-licht
-/series/edge-of-motion https://soundcloud.com/artaphine/artaphine-series-020-edge-of-motion
-/series/lake-haze https://soundcloud.com/artaphine/artaphine-series-021-lakehaze
-/series/glos https://soundcloud.com/artaphine/artaphine-series-022-glos
-/series/daniloincorvaia https://soundcloud.com/artaphine/artaphine-series-023-daniloincorvaia
-/series/celldod https://soundcloud.com/artaphine/artaphine-series-024-celldod
-/series/eomac https://soundcloud.com/artaphine/eomac-presents-bedouin-trax-artaphine-series-025
-/series/distant-echoes https://soundcloud.com/artaphine/distant-echoes-artaphine-series-026
-/series/symmetrical-behaviour https://soundcloud.com/artaphine/artaphine-series-027-symmetrical-behaviour
-/series/arvu https://soundcloud.com/artaphine/arvu-live-artaphine-series-028
-/series/rhys-fulber https://soundcloud.com/artaphine/rhys-fulber-artaphine-series-029
-/series/abstract-division https://soundcloud.com/artaphine/abstract-division-artaphine-series-030
-/series/lewski https://soundcloud.com/artaphine/lewski-artaphine-series-031
-/series/domenico-crisci https://soundcloud.com/artaphine/domenico-crisci-artaphine-series-032
-/series/melier-avenue https://soundcloud.com/artaphine/melier-avenue-artaphine-series-033
-/series/naty-seres https://soundcloud.com/artaphine/naty-seres-artaphine-series-034
-/series/amotik https://soundcloud.com/artaphine/amotik-artaphine-series-035
-/series/rune-bagge https://soundcloud.com/artaphine/rune-bagge-artaphine-series-036
-/series/moving-thoughts https://soundcloud.com/artaphine/moving-thoughts-live-artaphine-series-037
-/series/dj-varsovie https://soundcloud.com/artaphine/dj-varsovie-artaphine-series-038
-/series/temudo https://soundcloud.com/artaphine/temudo-artaphine-series-039
-/series/albert-van-abbe https://soundcloud.com/artaphine/albert-van-abbe-artaphine-series-040
-/series/gianni-vercetti https://soundcloud.com/artaphine/gianni-vercetti-artaphine-series-041
-/series/mrd https://soundcloud.com/artaphine/mrd-live-artaphine-series-042
-/series/unhuman https://soundcloud.com/artaphine/unhuman-artaphine-series-043
-/series/assembler-code https://soundcloud.com/artaphine/assembler-code-artaphine-series-044
-/series/nene-h https://soundcloud.com/artaphine/nene-h-artaphine-series-045
-/series/swarm-intelligence https://soundcloud.com/artaphine/swarm-intelligence-artaphine-series-046
-/series/sedvs https://soundcloud.com/artaphine/sedvs-artaphine-series-047
-/series/trudge https://soundcloud.com/artaphine/trudge-live-artaphine-series-048
-/series/ryan-james-ford https://soundcloud.com/artaphine/ryan-james-ford-artaphine-series-049
-/series/shdw-obscure-shape https://soundcloud.com/artaphine/shdw-obscure-shape-artaphine-series-050
-/series/border-one https://soundcloud.com/artaphine/border-one-artaphine-series-051
-/series/salome https://soundcloud.com/artaphine/salome-artaphine-series-052
-/series/hitam https://soundcloud.com/artaphine/hitam-artaphine-series-053
-/series/tim-tama https://soundcloud.com/artaphine/tim-tama-artaphine-series-054
-/series/lokier https://soundcloud.com/artaphine/lokier-artaphine-series-055
-/series/rove-ranger https://soundcloud.com/artaphine/rove-ranger-artaphine-series-056
-/series/rommek https://soundcloud.com/artaphine/rommek-artaphine-series-057
-/series/volpe https://soundcloud.com/artaphine/volpe-artaphine-series-058
-/series/assumption https://soundcloud.com/artaphine/assumption-artaphine-series-059
-/series/norback https://soundcloud.com/artaphine/norbak-artaphine-series-060
-/series/julian-muller https://soundcloud.com/artaphine/julian-muller-artaphine-series-061
-/series/yanamaste https://soundcloud.com/artaphine/yanamaste-artaphine-series-062
-/series/coco-bryce https://soundcloud.com/artaphine/coco-bryce-artaphine-series-063
-/series/volster https://soundcloud.com/artaphine/volster-artaphine-series-064
-/series/raar https://soundcloud.com/artaphine/raar-artaphine-series-065
-/series/747 https://soundcloud.com/artaphine/747-artaphine-series-066
-/series/the-lady-machine https://soundcloud.com/artaphine/the-lady-machine-artaphine-series-067
-/series/sina-xx https://soundcloud.com/artaphine/sina-xx-artaphine-series-068
-/series/arkan https://soundcloud.com/artaphine/arkan-artaphine-series-069
-/series/keith-carnal/ https://soundcloud.com/artaphine/keith-carnal-artaphine-series-070
-/series/cressida https://soundcloud.com/artaphine/cressida-artaphine-series-071/
-/series/linn-elisabet https://soundcloud.com/artaphine/linn-elisabet-artaphine-series-072
-/series/marco-bruno https://soundcloud.com/artaphine/marco-bruno-artaphine-series-073
-/series/somniac-one https://soundcloud.com/artaphine/somniac-one-artaphine-series-074
-/series/michal-jablonski https://soundcloud.com/artaphine/michal-jablonski-artaphine-series-075
-/series/ignota https://soundcloud.com/artaphine/ignota-artaphine-series-076
-/series/tom-place https://soundcloud.com/artaphine/tom-place-artaphine-series-077
-/series/mathis-ruffing https://soundcloud.com/artaphine/mathis-ruffing-artaphine-series-078
-/series/cravo https://soundcloud.com/artaphine/cravo-artaphine-series-079
-/series/djplanttexture https://soundcloud.com/artaphine/dj-plant-texture-artaphine-series-080
-/series/clotur https://soundcloud.com/artaphine/clotur-artaphine-series-081
-/series/henning-baer https://soundcloud.com/artaphine/henning-baer-artaphine-series-082
-/series/measure-divide https://soundcloud.com/artaphine/measure-divide-artaphine-series-083
-/series/kameliia https://soundcloud.com/artaphine/kameliia-artaphine-series-084
-/series/nick-moody https://soundcloud.com/artaphine/nick-moody-artaphine-series-085
-/series/quelza https://soundcloud.com/artaphine/quelza-artaphine-series-086
-/series/conceptual https://soundcloud.com/artaphine/conceptual-artaphine-series-087
-/series/sorcery https://soundcloud.com/artaphine/sorcery-artaphine-series-088
-/series/insolate https://soundcloud.com/artaphine/insolate-artaphine-series-089
-/series/rebecca-delle-piane https://soundcloud.com/artaphine/rebecca-delle-piane-artaphine-series-090
-/series/hollden https://soundcloud.com/artaphine/hollden-artaphine-series-091
-/series/tauceti https://soundcloud.com/artaphine/tauceti-artaphine-series-092/
-/series/grafin https://soundcloud.com/artaphine/grafin-artaphine-series-093
-/series/perfo https://soundcloud.com/artaphine/perfo-artaphine-series-094
-/series/yogg https://soundcloud.com/artaphine/yogg-artaphine-series-095
-/series/jltz https://soundcloud.com/artaphine/jltz-artaphine-series-096
-/series/hysteria-temple-foundation https://soundcloud.com/artaphine/hysteria-temple-foundation-artaphine-series-097/
-/series/thoms-traxx https://soundcloud.com/artaphine/thoms-traxx-artaphine-series-098
-/series/paula-koski https://soundcloud.com/artaphine/paula-koski-artaphine-series-099/
-/series/head-front-panel https://soundcloud.com/artaphine/head-front-panel-artaphine-series-100
-/series/comrade-winston-2022 https://soundcloud.com/artaphine/comrade-winston-artaphine-series-101
-/series/blanka https://soundcloud.com/artaphine/blanka-artaphine-series-102
-/series/any-mello https://soundcloud.com/artaphine/any-mello-artaphine-series-103
-/series/remco-beekwilder https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104
-/series/fergus-sweetland https://soundcloud.com/artaphine/fergus-sweetland-artaphine-series-105
-/series/essy https://soundcloud.com/artaphine/essy-artaphine-series-106
-/series/jephta https://soundcloud.com/artaphine/jephta-artaphine-series-107
-/series/delta-division https://soundcloud.com/artaphine/delta-division-artaphine-series-108
-/series/ancient-methods https://soundcloud.com/artaphine/ancient-methods-artaphine-series-109
-/series/finalversion3 https://soundcloud.com/artaphine/finalversion3-artaphine-series-110
-/series/crystal-geometry https://soundcloud.com/artaphine/crystal-geometry-artaphine-series-111
-/series/sama https://soundcloud.com/artaphine/sama-artaphine-series-112
+/series/tommy-holohan https://soundcloud.com/artaphine/artaphine-series-001-tommy-holohan 301
+/series/tommy-holohan/ https://soundcloud.com/artaphine/artaphine-series-001-tommy-holohan 301
+/series/anthro https://soundcloud.com/artaphine/artaphine-series-002-anthro-live 301
+/series/anthro/ https://soundcloud.com/artaphine/artaphine-series-002-anthro-live 301
+/series/myler-ossian https://soundcloud.com/artaphine/artaphine-series-003-myler-ossian-live-at-intercell 301
+/series/myler-ossian/ https://soundcloud.com/artaphine/artaphine-series-003-myler-ossian-live-at-intercell 301
+/series/sp-x https://soundcloud.com/artaphine/artaphine-series-004-sp-x 301
+/series/sp-x/ https://soundcloud.com/artaphine/artaphine-series-004-sp-x 301
+/series/ireen-amnes https://soundcloud.com/artaphine/artaphine-series-005-ireen-amnes 301
+/series/ireen-amnes/ https://soundcloud.com/artaphine/artaphine-series-005-ireen-amnes 301
+/series/brutuzz https://soundcloud.com/artaphine/artaphine-series-006-brutuzz 301
+/series/brutuzz/ https://soundcloud.com/artaphine/artaphine-series-006-brutuzz 301
+/series/silent-one https://soundcloud.com/artaphine/artaphine-series-007-silent-one 301
+/series/silent-one/ https://soundcloud.com/artaphine/artaphine-series-007-silent-one 301
+/series/echoes-of-october https://soundcloud.com/artaphine/artaphine-series-008-echoes-of-october 301
+/series/echoes-of-october/ https://soundcloud.com/artaphine/artaphine-series-008-echoes-of-october 301
+/series/aoud https://soundcloud.com/artaphine/artaphine-series-009-aoud 301
+/series/aoud/ https://soundcloud.com/artaphine/artaphine-series-009-aoud 301
+/series/and https://soundcloud.com/artaphine/artaphine-series-010-and 301
+/series/and/ https://soundcloud.com/artaphine/artaphine-series-010-and 301
+/series/comrade-winston https://soundcloud.com/artaphine/artaphine-series-011-comrade-winston 301
+/series/comrade-winston/ https://soundcloud.com/artaphine/artaphine-series-011-comrade-winston 301
+/series/endlec https://soundcloud.com/artaphine/artaphine-series-012-endlec 301
+/series/endlec/ https://soundcloud.com/artaphine/artaphine-series-012-endlec 301
+/series/annanan https://soundcloud.com/artaphine/artaphine-series-013-annanan-live 301
+/series/annanan/ https://soundcloud.com/artaphine/artaphine-series-013-annanan-live 301
+/series/dimi-angelis https://soundcloud.com/artaphine/artaphine-series-014-dimi-angelis 301
+/series/dimi-angelis/ https://soundcloud.com/artaphine/artaphine-series-014-dimi-angelis 301
+/series/the-sixteen-steps https://soundcloud.com/artaphine/artaphine-series-015-the-sixteen-steps 301
+/series/the-sixteen-steps/ https://soundcloud.com/artaphine/artaphine-series-015-the-sixteen-steps 301
+/series/keikari https://soundcloud.com/artaphine/artaphine-series-016-keikari 301
+/series/keikari/ https://soundcloud.com/artaphine/artaphine-series-016-keikari 301
+/series/rendered https://soundcloud.com/artaphine/artaphine-series-017-rendered 301
+/series/rendered/ https://soundcloud.com/artaphine/artaphine-series-017-rendered 301
+/series/mod3rn https://soundcloud.com/artaphine/artaphine-series-018-mod3rn 301
+/series/mod3rn/ https://soundcloud.com/artaphine/artaphine-series-018-mod3rn 301
+/series/demian-licht https://soundcloud.com/artaphine/artaphine-series-019-demian-licht 301
+/series/demian-licht/ https://soundcloud.com/artaphine/artaphine-series-019-demian-licht 301
+/series/edge-of-motion https://soundcloud.com/artaphine/artaphine-series-020-edge-of-motion 301
+/series/edge-of-motion/ https://soundcloud.com/artaphine/artaphine-series-020-edge-of-motion 301
+/series/lake-haze https://soundcloud.com/artaphine/artaphine-series-021-lakehaze 301
+/series/lake-haze/ https://soundcloud.com/artaphine/artaphine-series-021-lakehaze 301
+/series/glos https://soundcloud.com/artaphine/artaphine-series-022-glos 301
+/series/glos/ https://soundcloud.com/artaphine/artaphine-series-022-glos 301
+/series/daniloincorvaia https://soundcloud.com/artaphine/artaphine-series-023-daniloincorvaia 301
+/series/daniloincorvaia/ https://soundcloud.com/artaphine/artaphine-series-023-daniloincorvaia 301
+/series/celldod https://soundcloud.com/artaphine/artaphine-series-024-celldod 301
+/series/celldod/ https://soundcloud.com/artaphine/artaphine-series-024-celldod 301
+/series/eomac https://soundcloud.com/artaphine/eomac-presents-bedouin-trax-artaphine-series-025 301
+/series/eomac/ https://soundcloud.com/artaphine/eomac-presents-bedouin-trax-artaphine-series-025 301
+/series/distant-echoes https://soundcloud.com/artaphine/distant-echoes-artaphine-series-026 301
+/series/distant-echoes/ https://soundcloud.com/artaphine/distant-echoes-artaphine-series-026 301
+/series/symmetrical-behaviour https://soundcloud.com/artaphine/artaphine-series-027-symmetrical-behaviour 301
+/series/symmetrical-behaviour/ https://soundcloud.com/artaphine/artaphine-series-027-symmetrical-behaviour 301
+/series/arvu https://soundcloud.com/artaphine/arvu-live-artaphine-series-028 301
+/series/arvu/ https://soundcloud.com/artaphine/arvu-live-artaphine-series-028 301
+/series/rhys-fulber https://soundcloud.com/artaphine/rhys-fulber-artaphine-series-029 301
+/series/rhys-fulber/ https://soundcloud.com/artaphine/rhys-fulber-artaphine-series-029 301
+/series/abstract-division https://soundcloud.com/artaphine/abstract-division-artaphine-series-030 301
+/series/abstract-division/ https://soundcloud.com/artaphine/abstract-division-artaphine-series-030 301
+/series/lewski https://soundcloud.com/artaphine/lewski-artaphine-series-031 301
+/series/lewski/ https://soundcloud.com/artaphine/lewski-artaphine-series-031 301
+/series/domenico-crisci https://soundcloud.com/artaphine/domenico-crisci-artaphine-series-032 301
+/series/domenico-crisci/ https://soundcloud.com/artaphine/domenico-crisci-artaphine-series-032 301
+/series/melier-avenue https://soundcloud.com/artaphine/melier-avenue-artaphine-series-033 301
+/series/melier-avenue/ https://soundcloud.com/artaphine/melier-avenue-artaphine-series-033 301
+/series/naty-seres https://soundcloud.com/artaphine/naty-seres-artaphine-series-034 301
+/series/naty-seres/ https://soundcloud.com/artaphine/naty-seres-artaphine-series-034 301
+/series/amotik https://soundcloud.com/artaphine/amotik-artaphine-series-035 301
+/series/amotik/ https://soundcloud.com/artaphine/amotik-artaphine-series-035 301
+/series/rune-bagge https://soundcloud.com/artaphine/rune-bagge-artaphine-series-036 301
+/series/rune-bagge/ https://soundcloud.com/artaphine/rune-bagge-artaphine-series-036 301
+/series/moving-thoughts https://soundcloud.com/artaphine/moving-thoughts-live-artaphine-series-037 301
+/series/moving-thoughts/ https://soundcloud.com/artaphine/moving-thoughts-live-artaphine-series-037 301
+/series/dj-varsovie https://soundcloud.com/artaphine/dj-varsovie-artaphine-series-038 301
+/series/dj-varsovie/ https://soundcloud.com/artaphine/dj-varsovie-artaphine-series-038 301
+/series/temudo https://soundcloud.com/artaphine/temudo-artaphine-series-039 301
+/series/temudo/ https://soundcloud.com/artaphine/temudo-artaphine-series-039 301
+/series/albert-van-abbe https://soundcloud.com/artaphine/albert-van-abbe-artaphine-series-040 301
+/series/albert-van-abbe/ https://soundcloud.com/artaphine/albert-van-abbe-artaphine-series-040 301
+/series/gianni-vercetti https://soundcloud.com/artaphine/gianni-vercetti-artaphine-series-041 301
+/series/gianni-vercetti/ https://soundcloud.com/artaphine/gianni-vercetti-artaphine-series-041 301
+/series/mrd https://soundcloud.com/artaphine/mrd-live-artaphine-series-042 301
+/series/mrd/ https://soundcloud.com/artaphine/mrd-live-artaphine-series-042 301
+/series/unhuman https://soundcloud.com/artaphine/unhuman-artaphine-series-043 301
+/series/unhuman/ https://soundcloud.com/artaphine/unhuman-artaphine-series-043 301
+/series/assembler-code https://soundcloud.com/artaphine/assembler-code-artaphine-series-044 301
+/series/assembler-code/ https://soundcloud.com/artaphine/assembler-code-artaphine-series-044 301
+/series/nene-h https://soundcloud.com/artaphine/nene-h-artaphine-series-045 301
+/series/nene-h/ https://soundcloud.com/artaphine/nene-h-artaphine-series-045 301
+/series/swarm-intelligence https://soundcloud.com/artaphine/swarm-intelligence-artaphine-series-046 301
+/series/swarm-intelligence/ https://soundcloud.com/artaphine/swarm-intelligence-artaphine-series-046 301
+/series/sedvs https://soundcloud.com/artaphine/sedvs-artaphine-series-047 301
+/series/sedvs/ https://soundcloud.com/artaphine/sedvs-artaphine-series-047 301
+/series/trudge https://soundcloud.com/artaphine/trudge-live-artaphine-series-048 301
+/series/trudge/ https://soundcloud.com/artaphine/trudge-live-artaphine-series-048 301
+/series/ryan-james-ford https://soundcloud.com/artaphine/ryan-james-ford-artaphine-series-049 301
+/series/ryan-james-ford/ https://soundcloud.com/artaphine/ryan-james-ford-artaphine-series-049 301
+/series/shdw-obscure-shape https://soundcloud.com/artaphine/shdw-obscure-shape-artaphine-series-050 301
+/series/shdw-obscure-shape/ https://soundcloud.com/artaphine/shdw-obscure-shape-artaphine-series-050 301
+/series/border-one https://soundcloud.com/artaphine/border-one-artaphine-series-051 301
+/series/border-one/ https://soundcloud.com/artaphine/border-one-artaphine-series-051 301
+/series/salome https://soundcloud.com/artaphine/salome-artaphine-series-052 301
+/series/salome/ https://soundcloud.com/artaphine/salome-artaphine-series-052 301
+/series/hitam https://soundcloud.com/artaphine/hitam-artaphine-series-053 301
+/series/hitam/ https://soundcloud.com/artaphine/hitam-artaphine-series-053 301
+/series/tim-tama https://soundcloud.com/artaphine/tim-tama-artaphine-series-054 301
+/series/tim-tama/ https://soundcloud.com/artaphine/tim-tama-artaphine-series-054 301
+/series/lokier https://soundcloud.com/artaphine/lokier-artaphine-series-055 301
+/series/lokier/ https://soundcloud.com/artaphine/lokier-artaphine-series-055 301
+/series/rove-ranger https://soundcloud.com/artaphine/rove-ranger-artaphine-series-056 301
+/series/rove-ranger/ https://soundcloud.com/artaphine/rove-ranger-artaphine-series-056 301
+/series/rommek https://soundcloud.com/artaphine/rommek-artaphine-series-057 301
+/series/rommek/ https://soundcloud.com/artaphine/rommek-artaphine-series-057 301
+/series/volpe https://soundcloud.com/artaphine/volpe-artaphine-series-058 301
+/series/volpe/ https://soundcloud.com/artaphine/volpe-artaphine-series-058 301
+/series/assumption https://soundcloud.com/artaphine/assumption-artaphine-series-059 301
+/series/assumption/ https://soundcloud.com/artaphine/assumption-artaphine-series-059 301
+/series/norback https://soundcloud.com/artaphine/norbak-artaphine-series-060 301
+/series/norback/ https://soundcloud.com/artaphine/norbak-artaphine-series-060 301
+/series/julian-muller https://soundcloud.com/artaphine/julian-muller-artaphine-series-061 301
+/series/julian-muller/ https://soundcloud.com/artaphine/julian-muller-artaphine-series-061 301
+/series/yanamaste https://soundcloud.com/artaphine/yanamaste-artaphine-series-062 301
+/series/yanamaste/ https://soundcloud.com/artaphine/yanamaste-artaphine-series-062 301
+/series/coco-bryce https://soundcloud.com/artaphine/coco-bryce-artaphine-series-063 301
+/series/coco-bryce/ https://soundcloud.com/artaphine/coco-bryce-artaphine-series-063 301
+/series/volster https://soundcloud.com/artaphine/volster-artaphine-series-064 301
+/series/volster/ https://soundcloud.com/artaphine/volster-artaphine-series-064 301
+/series/raar https://soundcloud.com/artaphine/raar-artaphine-series-065 301
+/series/raar/ https://soundcloud.com/artaphine/raar-artaphine-series-065 301
+/series/747 https://soundcloud.com/artaphine/747-artaphine-series-066 301
+/series/747/ https://soundcloud.com/artaphine/747-artaphine-series-066 301
+/series/the-lady-machine https://soundcloud.com/artaphine/the-lady-machine-artaphine-series-067 301
+/series/the-lady-machine/ https://soundcloud.com/artaphine/the-lady-machine-artaphine-series-067 301
+/series/sina-xx https://soundcloud.com/artaphine/sina-xx-artaphine-series-068 301
+/series/sina-xx/ https://soundcloud.com/artaphine/sina-xx-artaphine-series-068 301
+/series/arkan https://soundcloud.com/artaphine/arkan-artaphine-series-069 301
+/series/arkan/ https://soundcloud.com/artaphine/arkan-artaphine-series-069 301
+/series/keith-carnal/ https://soundcloud.com/artaphine/keith-carnal-artaphine-series-070 301
+/series/keith-carnal// https://soundcloud.com/artaphine/keith-carnal-artaphine-series-070 301
+/series/cressida https://soundcloud.com/artaphine/cressida-artaphine-series-071/ 301
+/series/cressida/ https://soundcloud.com/artaphine/cressida-artaphine-series-071/ 301
+/series/linn-elisabet https://soundcloud.com/artaphine/linn-elisabet-artaphine-series-072 301
+/series/linn-elisabet/ https://soundcloud.com/artaphine/linn-elisabet-artaphine-series-072 301
+/series/marco-bruno https://soundcloud.com/artaphine/marco-bruno-artaphine-series-073 301
+/series/marco-bruno/ https://soundcloud.com/artaphine/marco-bruno-artaphine-series-073 301
+/series/somniac-one https://soundcloud.com/artaphine/somniac-one-artaphine-series-074 301
+/series/somniac-one/ https://soundcloud.com/artaphine/somniac-one-artaphine-series-074 301
+/series/michal-jablonski https://soundcloud.com/artaphine/michal-jablonski-artaphine-series-075 301
+/series/michal-jablonski/ https://soundcloud.com/artaphine/michal-jablonski-artaphine-series-075 301
+/series/ignota https://soundcloud.com/artaphine/ignota-artaphine-series-076 301
+/series/ignota/ https://soundcloud.com/artaphine/ignota-artaphine-series-076 301
+/series/tom-place https://soundcloud.com/artaphine/tom-place-artaphine-series-077 301
+/series/tom-place/ https://soundcloud.com/artaphine/tom-place-artaphine-series-077 301
+/series/mathis-ruffing https://soundcloud.com/artaphine/mathis-ruffing-artaphine-series-078 301
+/series/mathis-ruffing/ https://soundcloud.com/artaphine/mathis-ruffing-artaphine-series-078 301
+/series/cravo https://soundcloud.com/artaphine/cravo-artaphine-series-079 301
+/series/cravo/ https://soundcloud.com/artaphine/cravo-artaphine-series-079 301
+/series/djplanttexture https://soundcloud.com/artaphine/dj-plant-texture-artaphine-series-080 301
+/series/djplanttexture/ https://soundcloud.com/artaphine/dj-plant-texture-artaphine-series-080 301
+/series/clotur https://soundcloud.com/artaphine/clotur-artaphine-series-081 301
+/series/clotur/ https://soundcloud.com/artaphine/clotur-artaphine-series-081 301
+/series/henning-baer https://soundcloud.com/artaphine/henning-baer-artaphine-series-082 301
+/series/henning-baer/ https://soundcloud.com/artaphine/henning-baer-artaphine-series-082 301
+/series/measure-divide https://soundcloud.com/artaphine/measure-divide-artaphine-series-083 301
+/series/measure-divide/ https://soundcloud.com/artaphine/measure-divide-artaphine-series-083 301
+/series/kameliia https://soundcloud.com/artaphine/kameliia-artaphine-series-084 301
+/series/kameliia/ https://soundcloud.com/artaphine/kameliia-artaphine-series-084 301
+/series/nick-moody https://soundcloud.com/artaphine/nick-moody-artaphine-series-085 301
+/series/nick-moody/ https://soundcloud.com/artaphine/nick-moody-artaphine-series-085 301
+/series/quelza https://soundcloud.com/artaphine/quelza-artaphine-series-086 301
+/series/quelza/ https://soundcloud.com/artaphine/quelza-artaphine-series-086 301
+/series/conceptual https://soundcloud.com/artaphine/conceptual-artaphine-series-087 301
+/series/conceptual/ https://soundcloud.com/artaphine/conceptual-artaphine-series-087 301
+/series/sorcery https://soundcloud.com/artaphine/sorcery-artaphine-series-088 301
+/series/sorcery/ https://soundcloud.com/artaphine/sorcery-artaphine-series-088 301
+/series/insolate https://soundcloud.com/artaphine/insolate-artaphine-series-089 301
+/series/insolate/ https://soundcloud.com/artaphine/insolate-artaphine-series-089 301
+/series/rebecca-delle-piane https://soundcloud.com/artaphine/rebecca-delle-piane-artaphine-series-090 301
+/series/rebecca-delle-piane/ https://soundcloud.com/artaphine/rebecca-delle-piane-artaphine-series-090 301
+/series/hollden https://soundcloud.com/artaphine/hollden-artaphine-series-091 301
+/series/hollden/ https://soundcloud.com/artaphine/hollden-artaphine-series-091 301
+/series/tauceti https://soundcloud.com/artaphine/tauceti-artaphine-series-092/ 301
+/series/tauceti/ https://soundcloud.com/artaphine/tauceti-artaphine-series-092/ 301
+/series/grafin https://soundcloud.com/artaphine/grafin-artaphine-series-093 301
+/series/grafin/ https://soundcloud.com/artaphine/grafin-artaphine-series-093 301
+/series/perfo https://soundcloud.com/artaphine/perfo-artaphine-series-094 301
+/series/perfo/ https://soundcloud.com/artaphine/perfo-artaphine-series-094 301
+/series/yogg https://soundcloud.com/artaphine/yogg-artaphine-series-095 301
+/series/yogg/ https://soundcloud.com/artaphine/yogg-artaphine-series-095 301
+/series/jltz https://soundcloud.com/artaphine/jltz-artaphine-series-096 301
+/series/jltz/ https://soundcloud.com/artaphine/jltz-artaphine-series-096 301
+/series/hysteria-temple-foundation https://soundcloud.com/artaphine/hysteria-temple-foundation-artaphine-series-097/ 301
+/series/hysteria-temple-foundation/ https://soundcloud.com/artaphine/hysteria-temple-foundation-artaphine-series-097/ 301
+/series/thoms-traxx https://soundcloud.com/artaphine/thoms-traxx-artaphine-series-098 301
+/series/thoms-traxx/ https://soundcloud.com/artaphine/thoms-traxx-artaphine-series-098 301
+/series/paula-koski https://soundcloud.com/artaphine/paula-koski-artaphine-series-099/ 301
+/series/paula-koski/ https://soundcloud.com/artaphine/paula-koski-artaphine-series-099/ 301
+/series/head-front-panel https://soundcloud.com/artaphine/head-front-panel-artaphine-series-100 301
+/series/head-front-panel/ https://soundcloud.com/artaphine/head-front-panel-artaphine-series-100 301
+/series/comrade-winston-2022 https://soundcloud.com/artaphine/comrade-winston-artaphine-series-101 301
+/series/comrade-winston-2022/ https://soundcloud.com/artaphine/comrade-winston-artaphine-series-101 301
+/series/blanka https://soundcloud.com/artaphine/blanka-artaphine-series-102 301
+/series/blanka/ https://soundcloud.com/artaphine/blanka-artaphine-series-102 301
+/series/any-mello https://soundcloud.com/artaphine/any-mello-artaphine-series-103 301
+/series/any-mello/ https://soundcloud.com/artaphine/any-mello-artaphine-series-103 301
+/series/remco-beekwilder https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104 301
+/series/remco-beekwilder/ https://soundcloud.com/artaphine/remco-beekwilder-artaphine-series-104 301
+/series/fergus-sweetland https://soundcloud.com/artaphine/fergus-sweetland-artaphine-series-105 301
+/series/fergus-sweetland/ https://soundcloud.com/artaphine/fergus-sweetland-artaphine-series-105 301
+/series/essy https://soundcloud.com/artaphine/essy-artaphine-series-106 301
+/series/essy/ https://soundcloud.com/artaphine/essy-artaphine-series-106 301
+/series/jephta https://soundcloud.com/artaphine/jephta-artaphine-series-107 301
+/series/jephta/ https://soundcloud.com/artaphine/jephta-artaphine-series-107 301
+/series/delta-division https://soundcloud.com/artaphine/delta-division-artaphine-series-108 301
+/series/delta-division/ https://soundcloud.com/artaphine/delta-division-artaphine-series-108 301
+/series/ancient-methods https://soundcloud.com/artaphine/ancient-methods-artaphine-series-109 301
+/series/ancient-methods/ https://soundcloud.com/artaphine/ancient-methods-artaphine-series-109 301
+/series/finalversion3 https://soundcloud.com/artaphine/finalversion3-artaphine-series-110 301
+/series/finalversion3/ https://soundcloud.com/artaphine/finalversion3-artaphine-series-110 301
+/series/crystal-geometry https://soundcloud.com/artaphine/crystal-geometry-artaphine-series-111 301
+/series/crystal-geometry/ https://soundcloud.com/artaphine/crystal-geometry-artaphine-series-111 301
+/series/sama https://soundcloud.com/artaphine/sama-artaphine-series-112 301
+/series/sama/ https://soundcloud.com/artaphine/sama-artaphine-series-112 301
 
 # END PODCASTS NAME
 
 # PODCAST LATEST
 
-/series/latest https://soundcloud.com/artaphine/sama-artaphine-series-112
+/series/latest https://soundcloud.com/artaphine/sama-artaphine-series-112 301
+/series/latest/ https://soundcloud.com/artaphine/sama-artaphine-series-112 301
 
 # END PODCAST LATEST
 
 # BEGIN ARTAPHINE RECORDS V/ARTA RELEASES
 
-/records/varta001 https://artaphine.bandcamp.com/album/various-artaphine-001
+/records/varta001 https://artaphine.bandcamp.com/album/various-artaphine-001 301
+/records/varta001/ https://artaphine.bandcamp.com/album/various-artaphine-001 301
 
 # END ARTAPHINE RECORDS V/ARTA RELEASES
 
 # BEGIN ARTAPHINE RECORDS ARTAD RELEASES
 
-/records/artad001 https://artaphine.bandcamp.com/album/melting-shapes-ep
+/records/artad001 https://artaphine.bandcamp.com/album/melting-shapes-ep 301
+/records/artad001/ https://artaphine.bandcamp.com/album/melting-shapes-ep 301
 
 # END ARTAPHINE RECORDS V/ARTA RELEASES
 
 # BEGIN ARTAPHINE RECORDS LATEST
 
-/records/latest https://artaphine.bandcamp.com/album/melting-shapes-ep
+/records/latest https://artaphine.bandcamp.com/album/melting-shapes-ep 301
+/records/latest/ https://artaphine.bandcamp.com/album/melting-shapes-ep 301
 
 # BEGIN ARTAPHINE RECORDS LATEST
 
 # 404 behaviour
 
-* /index.html
+# Unknown addresses are handled by 404.html, which forwards to the homepage.
